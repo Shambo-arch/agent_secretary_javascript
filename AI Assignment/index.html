@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shambo Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Pure HTML CSS link -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand">
+          Shambo<span class="accent"> Louis Marie</span>
+        </a>
+        <nav class="nav" aria-label="Main Navigation">
+          <button
+            class="nav-toggle"
+            aria-label="Toggle navigation"
+            aria-controls="nav-menu"
+            aria-expanded="false"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+          <ul id="nav-menu" class="nav-menu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#work" class="nav-link">Work</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="#assistant" class="nav-link">Assistant</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            Hi, I'm Louis Marie
+            <span class="brand-highlight">SHAMBO,</span>
+          </h1>
+          <p class="hero-description">IT Professional - Software Developer</p>
+          <div class="cta-row">
+            <a href="#work" class="btn primary">View My Work</a>
+            <a href="#contact" class="btn secondary">Let's Talk</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="images/5-min.jpg"
+            alt="Hero Image"
+            height="100%"
+            width="100%"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Projects -->
+    <section id="work" class="work">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Selected Work</h2>
+          <p class="section-subtitle">
+            A curated collection of projects showcasing design excellence and
+            technical expertise.
+          </p>
+        </div>
+        <div class="grid projects-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="images/Landing_Page.png"
+                height="100%"
+                width="100%"
+                alt="E-commerce Platform"
+              />
+              <div class="project-overlay">
+                <span class="overlay-text">View Details</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Digital Agency</h3>
+              <p>
+                Modern Digital Agency, for digital marketing, social media
+                advertisement and graphic design
+              </p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">UI/UX</span>
+              </div>
+              <a href="#" class="project-link">View Case Study →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="images/Party-RSVP.jpg"
+                height="100%"
+                width="100%"
+                alt="Dashboard Analytics"
+              />
+              <div class="project-overlay">
+                <span class="overlay-text">View Details</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Party-Reservez SVP</h3>
+              <p>Reserver your spot in the party, invite your friends</p>
+              <div class="project-tags">
+                <span class="tag">Vue.js</span>
+                <span class="tag">D3.js</span>
+                <span class="tag">API</span>
+              </div>
+              <a href="#" class="project-link">View Case Study →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="images/Audio_app.jpg"
+                height="100%"
+                width="100%"
+                alt="Mobile App Design"
+              />
+              <div class="project-overlay">
+                <span class="overlay-text">View Details</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Audio application</h3>
+              <p>
+                Intuitive audio application, for stream exclusive music of a
+                choir
+              </p>
+              <div class="project-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Figma</span>
+                <span class="tag">Mobile</span>
+              </div>
+              <a href="#" class="project-link">View Case Study →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <div class="about-content">
+          <div class="avatar-container">
+            <div class="avatar">
+              <img
+                src="images/Profile_picture.jpg"
+                height="100%"
+                width="100%"
+                alt="Shambo Louis Marie"
+              />
+            </div>
+          </div>
+          <div class="bio">
+            <h2 class="section-title">About Me</h2>
+            <p class="bio-text">
+              I'm a passionate designer-developer who bridges the gap between
+              beautiful design and functional code. With expertise in modern web
+              technologies and a keen eye for detail, I create digital
+              experiences that not only look stunning but perform flawlessly.
+            </p>
+            <p class="bio-text">
+              When I'm not crafting interfaces, you'll find me exploring new
+              design trends, contributing to open-source projects, or mentoring
+              aspiring developers.
+            </p>
+            <div class="skills-container">
+              <h3>Core Skills</h3>
+              <ul class="skills">
+                <li>HTML5 / CSS3 / JavaScript ES6+</li>
+                <li>React / Vue.js / Node.js</li>
+                <li>Responsive & Accessible Design</li>
+                <li>Performance Optimization</li>
+                <li>UI/UX Design & Prototyping</li>
+                <li>Version Control & CI/CD</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="section-subtitle">
+            Ready to bring your vision to life? Let's discuss your project.
+          </p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p>
+              I'm always excited to work on new projects and collaborate with
+              creative minds.
+            </p>
+            <div class="contact-methods">
+              <div class="contact-method">
+                <strong>Email:</strong>
+                <span>lshambo96@gmail.com</span>
+              </div>
+              <div class="contact-method">
+                <strong>Location:</strong>
+                <span>Kigali, Rwanda</span>
+              </div>
+              <div class="contact-method">
+                <strong>Response Time:</strong>
+                <span>Within 24 hours</span>
+              </div>
+            </div>
+          </div>
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Full Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                required
+                placeholder="Your full name"
+              />
+            </div>
+            <div class="form-row">
+              <label for="email">Email Address</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                placeholder="your.email@example.com"
+              />
+            </div>
+            <div class="form-row">
+              <label for="subject">Project Type</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a service</option>
+                <option value="web-design">Web Design</option>
+                <option value="web-development">Web Development</option>
+                <option value="ui-ux">UI/UX Design</option>
+                <option value="consultation">Consultation</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">Project Details</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                placeholder="Tell me about your project, timeline, and goals..."
+              ></textarea>
+            </div>
+            <button class="btn primary" type="submit">Send Message</button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Assistant -->
+    <section id="assistant" class="assistant">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Personal Assistant</h2>
+          <p class="section-subtitle">
+            Ask questions about my work or schedule a consultation.
+          </p>
+        </div>
+
+        <div class="assistant-content">
+          <div class="chatbot-container">
+            <div id="chatbot" class="chatbot">
+              <div id="chat-output" class="chat-output">
+                <div class="chat-message bot-message">
+                  <p>
+                    Hi! I'm SHAMBO' s assistant. Feel free to ask me about my
+                    portfolio, experience, or services. How can I help you
+                    today?
+                  </p>
+                </div>
+              </div>
+              <div class="chat-input-container">
+                <textarea
+                  id="chat-input"
+                  placeholder="Ask me about my portfolio, skills, or experience..."
+                  rows="2"
+                ></textarea>
+                <button id="chat-send" class="chat-send-btn">
+                  <span>Send</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="appointment-container">
+            <form id="appt-form" class="appointment-form">
+              <h3>Schedule a Consultation</h3>
+              <p>Book a free 30-minute consultation to discuss your project.</p>
+
+              <div class="form-row">
+                <label for="appt-name">Name</label>
+                <input
+                  type="text"
+                  id="appt-name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="appt-email">Email</label>
+                <input
+                  type="email"
+                  id="appt-email"
+                  name="email"
+                  placeholder="your.email@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="appt-time">Preferred Date & Time</label>
+                <input
+                  type="datetime-local"
+                  id="appt-time"
+                  name="scheduled_time"
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="appt-message">Message (Optional)</label>
+                <textarea
+                  id="appt-message"
+                  name="message"
+                  rows="3"
+                  placeholder="Brief description of what you'd like to discuss..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn primary">
+                Schedule Consultation
+              </button>
+              <p id="appt-status" class="form-status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-main">
+            <div class="footer-brand">
+              <h3>Shambo Louis Marie</h3>
+              <p>Full stack Developer</p>
+            </div>
+            <div class="footer-links">
+              <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                  <li><a href="#home">Home</a></li>
+                  <li><a href="#work">Portfolio</a></li>
+                  <li><a href="#about">About</a></li>
+                  <li><a href="#contact">Contact</a></li>
+                </ul>
+              </div>
+              <div class="footer-column">
+                <h4>Services</h4>
+                <ul>
+                  <li><a href="#work">Web Design</a></li>
+                  <li><a href="#work">Web Development</a></li>
+                  <li><a href="#work">UI/UX Design</a></li>
+                  <li><a href="#assistant">Consultation</a></li>
+                </ul>
+              </div>
+              <div class="footer-column">
+                <h4>Connect</h4>
+                <ul class="social-links">
+                  <li><a href="#" target="_blank">LinkedIn</a></li>
+                  <li><a href="#" target="_blank">GitHub</a></li>
+                  <li><a href="#" target="_blank">Twitter</a></li>
+                  <li><a href="#" target="_blank">Dribbble</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>
+              &copy; <span id="year"></span> SHAMBO Louis Marie. All Rights
+              reserved.
+            </p>
+            <div class="footer-bottom-links">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Pure HTML JS link -->
+    <script src="scripts.js"></script>
+  </body>
+</html>
